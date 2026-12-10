@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AIでサイトとCMS構築してみた</title>
+<title>？？でサイトとCMS構築してみた</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;700&family=Shippori+Mincho:wght@500;700&family=Noto+Sans+JP:wght@300;400;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -25,6 +25,10 @@
   .ask h3 { font-size: 26px; margin-bottom: 4px; }
   .ask p { font-size: 19px; color: var(--ink-light); }
   .ask .from { font-size: 14px; letter-spacing: .2em; color: var(--accent-gold); margin-bottom: 2px; }
+  /* 表紙の伏せ字と、最後の種明かし */
+  .mask { display: inline-block; background: var(--accent); color: var(--sakura-light); padding: 0 .12em; margin-right: .08em; line-height: 1.15; }
+  .reveal-word { font-family: var(--font-mincho); font-weight: 700; font-size: 150px; line-height: 1; color: var(--accent); letter-spacing: .04em; margin: 4px 0 30px; }
+  .stats.two-up { grid-template-columns: 1fr 1fr; max-width: 900px; }
   .url { font-family: var(--font-mincho); font-weight: 700; font-size: 104px; letter-spacing: .04em; color: var(--inverse-ink); line-height: 1.2; position: relative; z-index: 1; }
   .url .em { color: var(--sakura-mid); }
   .closing { font-size: 28px; color: var(--inverse-ink-soft); margin-top: 28px; position: relative; z-index: 1; }
@@ -41,17 +45,18 @@
     .ask h3 { font-size: 17px; }
     .ask p { font-size: 14px; }
     .url { font-size: 40px; }
+    .reveal-word { font-size: 72px; margin-bottom: 16px; }
     .closing { font-size: 16px; }
   }
 </style>
 </head>
-<body data-title="AIでサイトとCMS構築してみた">
+<body data-title="？？でサイトとCMS構築してみた">
 <div class="deck">
 
   <!-- 1 表紙 -->
   <section class="slide title sakura-bg">
     <div class="kicker">AI Lightning Talk · 2026.12</div>
-    <h1><span class="em">AI</span>でサイトと<br>CMS構築してみた</h1>
+    <h1><span class="mask" aria-label="伏せ字">？？</span>でサイトと<br>CMS構築してみた</h1>
     <p class="sub">クラフトステージのポータルサイト craftstage.jp を作りました</p>
     <div class="rule"></div>
     <div class="presenter">
@@ -147,7 +152,18 @@
     </div>
   </section>
 
-  <!-- 9 締め -->
+  <!-- 9 種明かし -->
+  <section class="slide">
+    <div class="kicker">Answer</div>
+    <h2>表紙の「？？」は、AIでした</h2>
+    <div class="reveal-word">AI</div>
+    <div class="stats two-up">
+      <div class="stat"><div class="n">翌日</div><div class="l">ドメインを取ってから、公開するまで</div></div>
+      <div class="stat"><div class="n">132<small style="font-size: 26px;"> / 206</small></div><div class="l">Claude と一緒に作ったコミット（12月7日時点）</div></div>
+    </div>
+  </section>
+
+  <!-- 10 締め -->
   <section class="slide inverse sakura-bg">
     <div class="kicker">Thank You</div>
     <p class="url"><span class="em">craftstage</span>.jp</p>
