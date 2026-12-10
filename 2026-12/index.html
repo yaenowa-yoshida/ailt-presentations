@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>？？でサイトとCMS構築してみた</title>
+<title>AIでサイトとCMS構築してみた</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;700&family=Shippori+Mincho:wght@500;700&family=Noto+Sans+JP:wght@300;400;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -25,10 +25,6 @@
   .ask h3 { font-size: 26px; margin-bottom: 4px; }
   .ask p { font-size: 19px; color: var(--ink-light); }
   .ask .from { font-size: 14px; letter-spacing: .2em; color: var(--accent-gold); margin-bottom: 2px; }
-  /* 表紙の伏せ字と、最後の種明かし */
-  .mask { display: inline-block; background: var(--accent); color: var(--sakura-light); padding: 0 .12em; margin-right: .08em; line-height: 1.15; }
-  .reveal-word { font-family: var(--font-mincho); font-weight: 700; font-size: 150px; line-height: 1; color: var(--accent); letter-spacing: .04em; margin: 4px 0 30px; }
-  .stats.two-up { grid-template-columns: 1fr 1fr; max-width: 900px; }
   .url { font-family: var(--font-mincho); font-weight: 700; font-size: 104px; letter-spacing: .04em; color: var(--inverse-ink); line-height: 1.2; position: relative; z-index: 1; }
   .url .em { color: var(--sakura-mid); }
   .closing { font-size: 28px; color: var(--inverse-ink-soft); margin-top: 28px; position: relative; z-index: 1; }
@@ -45,19 +41,18 @@
     .ask h3 { font-size: 17px; }
     .ask p { font-size: 14px; }
     .url { font-size: 40px; }
-    .reveal-word { font-size: 72px; margin-bottom: 16px; }
     .closing { font-size: 16px; }
   }
 </style>
 </head>
-<body data-title="？？でサイトとCMS構築してみた">
+<body data-title="AIでサイトとCMS構築してみた">
 <div class="deck">
 
   <!-- 1 表紙 -->
   <section class="slide title sakura-bg">
     <div class="kicker">AI Lightning Talk · 2026.12</div>
-    <h1><span class="mask" aria-label="伏せ字">？？</span>でサイトと<br>CMS構築してみた</h1>
-    <p class="sub">クラフトステージのポータルサイト craftstage.jp を作りました</p>
+    <h1><span class="em">AI</span>でサイトと<br>CMS構築してみた</h1>
+    <p class="sub">どのサイトかは、最後にお見せします</p>
     <div class="rule"></div>
     <div class="presenter">
       <img src="../_theme/logo.png" alt="ヤエノワロゴ">
@@ -77,10 +72,11 @@
       <div class="arrow">→</div>
       <div class="stat now"><div class="l">サイトを公開</div><div class="n">11/21</div></div>
     </div>
-    <div class="cards pair flat" style="margin-top: 28px;">
+    <div class="cards pair flat" style="margin-top: 20px;">
       <div class="card"><div class="who">フロント</div><h3>参加する人が見るページ</h3><p>次の予定や当日の案内を見られます。</p></div>
       <div class="card"><div class="who">管理画面（CMS）</div><h3>運営が更新する画面</h3><p>ブラウザだけで更新できます。</p></div>
     </div>
+    <p class="note sm" style="margin-top: 20px;">開発は AI の Claude と相談しながら進めました。コミット206件のうち132件が Claude との共同作業です（12月7日時点）。</p>
   </section>
 
   <!-- 3 機能1 イベント情報 -->
@@ -126,7 +122,7 @@
     <p class="lead">クラフトステージは、社会人が「学び・成長・交流」を通じて、<br>互いに応援しあうコミュニティです。</p>
     <div class="cards pair flat">
       <div class="card"><div class="who">connpass</div><h3>イベントへの申し込み</h3><p>参加と LT 枠の申し込みは、これまでどおり connpass です。</p></div>
-      <div class="card" style="border-color: var(--sakura-deep);"><div class="who">craftstage.jp</div><h3>案内と記録</h3><p>次の予定、当日の案内、これまでの活動をまとめています。</p></div>
+      <div class="card" style="border-color: var(--sakura-deep);"><div class="who">このサイト</div><h3>案内と記録</h3><p>次の予定、当日の案内、これまでの活動をまとめています。</p></div>
     </div>
   </section>
 
@@ -152,20 +148,9 @@
     </div>
   </section>
 
-  <!-- 9 種明かし -->
-  <section class="slide">
-    <div class="kicker">Answer</div>
-    <h2>表紙の「？？」は、AIでした</h2>
-    <div class="reveal-word">AI</div>
-    <div class="stats two-up">
-      <div class="stat"><div class="n">翌日</div><div class="l">ドメインを取ってから、公開するまで</div></div>
-      <div class="stat"><div class="n">132<small style="font-size: 26px;"> / 206</small></div><div class="l">Claude と一緒に作ったコミット（12月7日時点）</div></div>
-    </div>
-  </section>
-
-  <!-- 10 締め -->
+  <!-- 9 締め -->
   <section class="slide inverse sakura-bg">
-    <div class="kicker">Thank You</div>
+    <div class="kicker">This Site</div>
     <p class="url"><span class="em">craftstage</span>.jp</p>
     <p class="closing">ブックマークと、まわりの方への紹介をお願いします。</p>
   </section>
