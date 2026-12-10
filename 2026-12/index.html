@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>craftstage.jp の紹介</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;700&family=Shippori+Mincho:wght@500;700&family=Noto+Sans+JP:wght@300;400;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../_theme/deck.css?v=20261113i">
+<style>
+  /* この資料だけで使う部品 */
+  .lead { font-size: 24px; line-height: 1.75; color: var(--ink-mid); margin: -8px 0 28px; }
+  .cards.three.roomy { flex: 0 0 auto; margin-top: 12px; }
+  .cards.three.roomy .card { padding: 30px 28px; gap: 12px; }
+  .cards.three.roomy h3 { font-size: 23px; }
+  .cards.three.roomy p { font-size: 18px; line-height: 1.7; }
+  .cards.pair.flat { flex: 0 0 auto; }
+  .steps.big { margin-top: 20px; gap: 14px; }
+  .steps.big div { font-size: 24px; padding: 34px 12px; }
+  .steps.big small { font-size: 16px; margin-top: 8px; }
+  .ask { display: grid; grid-template-columns: 64px 1fr; gap: 18px; align-items: start; padding: 16px 0; border-bottom: .5px solid var(--paper-dark); }
+  .ask:last-child { border-bottom: 0; }
+  .ask .no { font-family: var(--font-mincho); font-size: 40px; font-weight: 700; color: var(--sakura-mid); line-height: 1; }
+  .ask h3 { font-size: 26px; margin-bottom: 4px; }
+  .ask p { font-size: 19px; color: var(--ink-light); }
+  .ask .from { font-size: 14px; letter-spacing: .2em; color: var(--accent-gold); margin-bottom: 2px; }
+  .url { font-family: var(--font-mincho); font-weight: 700; font-size: 104px; letter-spacing: .04em; color: var(--inverse-ink); line-height: 1.2; position: relative; z-index: 1; }
+  .url .em { color: var(--sakura-mid); }
+  .closing { font-size: 28px; color: var(--inverse-ink-soft); margin-top: 28px; position: relative; z-index: 1; }
+  @media (max-width: 760px) and (orientation: portrait) {
+    .lead { font-size: 15px; margin: -6px 0 16px; }
+    .cards.three.roomy .card { padding: 16px; }
+    .cards.three.roomy h3 { font-size: 17px; }
+    .cards.three.roomy p { font-size: 14px; }
+    .ask { grid-template-columns: 40px 1fr; gap: 10px; }
+    .steps.big { grid-template-columns: 1fr; gap: 8px; }
+    .steps.big div { font-size: 15px; padding: 12px 8px; }
+    .steps.big small { font-size: 11px; }
+    .ask .no { font-size: 26px; }
+    .ask h3 { font-size: 17px; }
+    .ask p { font-size: 14px; }
+    .url { font-size: 40px; }
+    .closing { font-size: 16px; }
+  }
+</style>
+</head>
+<body data-title="craftstage.jp の紹介">
+<div class="deck">
+
+  <!-- 1 表紙 -->
+  <section class="slide title sakura-bg">
+    <div class="kicker">AI Lightning Talk · 2026.12</div>
+    <h1><span class="em">craftstage.jp</span><br>の紹介</h1>
+    <p class="sub">クラフトステージのポータルサイトを使ってください</p>
+    <div class="rule"></div>
+    <div class="presenter">
+      <img src="../_theme/logo.png" alt="ヤエノワロゴ">
+      <div>
+        <div class="org">株式会社ヤエノワ　代表取締役</div>
+        <div class="name">吉田 勝大</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 構築の概要 -->
+  <section class="slide">
+    <div class="kicker">01 · Overview</div>
+    <h2>ドメインを取った翌日に公開しました</h2>
+    <div class="before-after">
+      <div class="stat"><div class="l">ドメインを取得</div><div class="n">11/20</div></div>
+      <div class="arrow">→</div>
+      <div class="stat now"><div class="l">サイトを公開</div><div class="n">11/21</div></div>
+    </div>
+    <div class="cards pair flat" style="margin-top: 28px;">
+      <div class="card"><div class="who">フロント</div><h3>参加する人が見るページ</h3><p>次の予定や当日の案内を見られます。</p></div>
+      <div class="card"><div class="who">管理画面</div><h3>運営が更新する画面</h3><p>ブラウザだけで更新できます。</p></div>
+    </div>
+  </section>
+
+  <!-- 3 機能1 イベント情報 -->
+  <section class="slide">
+    <div class="kicker">02 · Feature 1/3</div>
+    <h2>次のイベントがすぐに分かります</h2>
+    <p class="lead">トップに次のイベントを出し、イベントのページに当日必要なことをまとめました。</p>
+    <div class="cards three roomy">
+      <div class="card"><h3>日時と場所</h3><p>住所のある会場には、地図へのリンクも付けています。</p></div>
+      <div class="card"><h3>会場への行き方</h3><p>開催日までは、道順を写真つきで案内できます。</p></div>
+      <div class="card"><h3>LT の枠</h3><p>connpass のイベントページの表を、自動で取り込みます。</p></div>
+    </div>
+  </section>
+
+  <!-- 4 機能2 問い合わせ -->
+  <section class="slide">
+    <div class="kicker">03 · Feature 2/3</div>
+    <h2>運営への連絡はサイトから送れます</h2>
+    <p class="lead">問い合わせフォームから送ると、運営に届きます。運営は管理画面から返信します。</p>
+    <div class="cards three roomy">
+      <div class="card"><h3>当日の連絡</h3><p>遅れる、迷ったなど、短い一言で送れます。</p></div>
+      <div class="card"><h3>写真について</h3><p>削除・非表示の依頼を受け付けます。</p></div>
+      <div class="card"><h3>登壇の相談</h3><p>「はじめて登壇する方へ」のページから送れます。</p></div>
+    </div>
+  </section>
+
+  <!-- 5 機能3 登壇者ページ -->
+  <section class="slide">
+    <div class="kicker">04 · Feature 3/3</div>
+    <h2>登壇の記録が自分のページに残ります</h2>
+    <p class="lead">connpass の LT 枠で申し込んだ人は、自分で登壇者として登録できます。</p>
+    <div class="steps big">
+      <div>登壇者として登録<small>承認は要りません</small></div>
+      <div>マイページで自己紹介を書く<small>いつでも直せます</small></div>
+      <div class="pc">自己紹介ページを公開<small>運営が登壇の記録をつなぎます</small></div>
+    </div>
+  </section>
+
+  <!-- 6 どんなサイトか -->
+  <section class="slide">
+    <div class="kicker">05 · What It Is</div>
+    <h2>クラフトステージの入口です</h2>
+    <p class="lead">クラフトステージは、社会人が「学び・成長・交流」を通じて、<br>互いに応援しあうコミュニティです。</p>
+    <div class="cards pair flat">
+      <div class="card"><div class="who">connpass</div><h3>イベントへの申し込み</h3><p>参加と LT 枠の申し込みは、これまでどおり connpass です。</p></div>
+      <div class="card" style="border-color: var(--sakura-deep);"><div class="who">craftstage.jp</div><h3>案内と記録</h3><p>次の予定、当日の案内、これまでの活動をまとめています。</p></div>
+    </div>
+  </section>
+
+  <!-- 7 公開後の動き -->
+  <section class="slide">
+    <div class="kicker">06 · Since Launch</div>
+    <h2>公開して、動き始めています</h2>
+    <div>
+      <div class="trend"><span class="no">01</span><div><h3>問い合わせが届いています</h3><p>フォームから、実際に連絡をいただいています。</p></div></div>
+      <div class="trend"><span class="no">02</span><div><h3>11/23 から Google 検索に表示</h3><p>公開の2日後から、検索で見つかるようになりました。</p></div></div>
+      <div class="trend"><span class="no">03</span><div><h3>検索に載っていないページを直しています</h3><p>Search Console で、修正の検証を進めています。</p></div></div>
+    </div>
+  </section>
+
+  <!-- 8 お願い -->
+  <section class="slide">
+    <div class="kicker">07 · Please</div>
+    <h2>こんなふうに使ってください</h2>
+    <div>
+      <div class="ask"><span class="no">01</span><div><div class="from">Feature 1</div><h3>次の予定と会場への行き方は、サイトで確かめてください</h3><p>トップの「Next Event」からイベントのページを開けます。</p></div></div>
+      <div class="ask"><span class="no">02</span><div><div class="from">Feature 2</div><h3>質問や当日の連絡は、問い合わせフォームから送ってください</h3><p>遅れるときの一言も、写真の相談も、ここから送れます。</p></div></div>
+      <div class="ask"><span class="no">03</span><div><div class="from">Feature 3</div><h3>登壇したら、自己紹介ページを公開して紹介してください</h3><p>自分の登壇の記録として、SNS などで紹介してください。</p></div></div>
+    </div>
+  </section>
+
+  <!-- 9 締め -->
+  <section class="slide inverse sakura-bg">
+    <div class="kicker">Thank You</div>
+    <p class="url"><span class="em">craftstage</span>.jp</p>
+    <p class="closing">ブックマークと、まわりの方への紹介をお願いします。</p>
+  </section>
+
+</div>
+<div class="hint">← → / 左右の余白をクリックで移動 · F で全画面</div>
+<script src="../_theme/deck.js?v=20261113i"></script>
+</body>
+</html>
