@@ -25,6 +25,12 @@
   .ask h3 { font-size: 26px; margin-bottom: 4px; }
   .ask p { font-size: 19px; color: var(--ink-light); }
   .ask .from { font-size: 14px; letter-spacing: .2em; color: var(--accent-gold); margin-bottom: 2px; }
+  .split.shot-left { grid-template-columns: auto 1fr; gap: 40px; align-items: center; }
+  .shot { display: block; max-width: 100%; height: auto; border: .5px solid var(--paper-dark); box-shadow: 0 8px 24px var(--shadow-raised); }
+  .shotcol { display: grid; gap: 10px; margin: 0; }
+  .shotcol .cap { font-size: 15px; color: var(--ink-light); width: 0; min-width: 100%; }
+  .stats.one-col { grid-template-columns: 1fr; gap: 18px; margin: 0; }
+  .stats.one-col .stat .n small { font-size: 26px; }
   .url { font-family: var(--font-mincho); font-weight: 700; font-size: 104px; letter-spacing: .04em; color: var(--inverse-ink); line-height: 1.2; position: relative; z-index: 1; }
   .url .em { color: var(--sakura-mid); }
   .closing { font-size: 28px; color: var(--inverse-ink-soft); margin-top: 28px; position: relative; z-index: 1; }
@@ -41,6 +47,8 @@
     .ask h3 { font-size: 17px; }
     .ask p { font-size: 14px; }
     .url { font-size: 40px; }
+    .split.shot-left { grid-template-columns: 1fr; }
+    .shot { width: 100% !important; }
     .closing { font-size: 16px; }
   }
 </style>
@@ -126,7 +134,23 @@
     </div>
   </section>
 
-  <!-- 7 公開後の動き -->
+  <!-- 7 登壇者ページの実例 -->
+  <section class="slide">
+    <div class="kicker">05 · Speakers</div>
+    <h2>登壇者のページは、もうできています</h2>
+    <div class="split shot-left">
+      <figure class="shotcol">
+        <img class="shot" src="speaker-page.png" width="1200" height="687" style="width: 600px;" alt="craftstage.jp の登壇者ページの「これまでの登壇」。2026年9月12日から12月12日までの4回の登壇が、日付とイベント名、タイトルつきで並んでいる">
+        <figcaption class="cap">私の登壇者ページの「これまでの登壇」</figcaption>
+      </figure>
+      <div class="stats one-col">
+        <div class="stat"><div class="n">2<small>人</small></div><div class="l">公開中の登壇者ページ（12月11日時点）</div></div>
+        <div class="stat"><div class="n">4<small>回</small></div><div class="l">私のページに並んでいる登壇</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 公開後の動き -->
   <section class="slide">
     <div class="kicker">06 · Since Launch</div>
     <h2>公開して、動き始めています</h2>
@@ -137,7 +161,7 @@
     </div>
   </section>
 
-  <!-- 8 お願い -->
+  <!-- 9 お願い -->
   <section class="slide">
     <div class="kicker">07 · Please</div>
     <h2>こんなふうに使ってください</h2>
@@ -148,7 +172,7 @@
     </div>
   </section>
 
-  <!-- 9 締め -->
+  <!-- 10 締め -->
   <section class="slide inverse sakura-bg">
     <div class="kicker">This Site</div>
     <p class="url"><span class="em">craftstage</span>.jp</p>
