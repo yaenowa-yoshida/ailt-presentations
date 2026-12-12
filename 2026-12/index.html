@@ -29,6 +29,12 @@
   .shot { display: block; max-width: 100%; height: auto; border: .5px solid var(--paper-dark); box-shadow: 0 8px 24px var(--shadow-raised); }
   .shotcol { display: grid; gap: 10px; margin: 0; }
   .shotcol .cap { font-size: 15px; color: var(--ink-light); width: 0; min-width: 100%; }
+  .shot.qr { background: #fff; padding: 6px; }
+  .points { display: grid; gap: 0; }
+  .point { padding: 14px 0; border-bottom: .5px solid var(--paper-dark); }
+  .point:last-child { border-bottom: 0; }
+  .point h3 { font-size: 24px; margin-bottom: 4px; }
+  .point p { font-size: 18px; color: var(--ink-light); line-height: 1.6; }
   .stats.one-col { grid-template-columns: 1fr; gap: 18px; margin: 0; }
   .stats.one-col .stat .n small { font-size: 26px; }
   .url { font-family: var(--font-mincho); font-weight: 700; font-size: 104px; letter-spacing: .04em; color: var(--inverse-ink); line-height: 1.2; position: relative; z-index: 1; }
@@ -46,6 +52,9 @@
     .ask .no { font-size: 26px; }
     .ask h3 { font-size: 17px; }
     .ask p { font-size: 14px; }
+    .point h3 { font-size: 17px; }
+    .point p { font-size: 14px; }
+    .shot.qr { width: 200px !important; margin: 0 auto; }
     .url { font-size: 40px; }
     .split.shot-left { grid-template-columns: 1fr; }
     .shot { width: 100% !important; }
@@ -117,10 +126,16 @@
     <div class="kicker">04 · Feature 2/3</div>
     <h2>当日の写真を、みんなで共有できます</h2>
     <p class="lead">会場でお伝えする合言葉を入れると、イベントのページから写真を送れます。</p>
-    <div class="cards three roomy">
-      <div class="card"><h3>合言葉で送る</h3><p>一度に10枚まで。QR コードからも開けます。</p></div>
-      <div class="card"><h3>安心して載せる</h3><p>位置情報を消し、透かしを入れてから載せます。</p></div>
-      <div class="card"><h3>自分の写真を受け取る</h3><p>自分だけが写っている写真は、ダウンロードを頼めます。</p></div>
+    <div class="split shot-left">
+      <figure class="shotcol">
+        <img class="shot qr" src="photo-qr.png" width="492" height="492" style="width: 300px;" alt="12月12日のイベントのページにある、写真を送る欄を開く QR コード">
+        <figcaption class="cap">今日の写真は、ここから送れます</figcaption>
+      </figure>
+      <div class="points">
+        <div class="point"><h3>合言葉で送る</h3><p>一度に10枚まで。QR コードからも開けます。</p></div>
+        <div class="point"><h3>安心して載せる</h3><p>位置情報を消し、透かしを入れてから載せます。</p></div>
+        <div class="point"><h3>自分の写真を受け取る</h3><p>自分だけが写っている写真は、ダウンロードを頼めます。</p></div>
+      </div>
     </div>
   </section>
 
